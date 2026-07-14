@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="tr" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Görev Düzenle - GSD Todo</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+<div class="container">
+    <h1>Görevi Düzenle</h1>
+    <p class="subtitle">Başlık, açıklama, son tarih, öncelik ve kategoriyi değiştirebilirsin.</p>
+
+    <div class="card">
+        <form th:action="@{/tasks/{id}(id=${taskForm.id})}" th:object="${taskForm}" method="post">
+            <div class="field">
+                <label for="title">Başlık *</label>
+                <input type="text" id="title" th:field="*{title}"
+                       th:classappend="${#fields.hasErrors('title')} ? 'invalid'">
+                <div class="field-error" th:if="${#fields.hasErrors('title')}" th:errors="*{title}"></div>
+            </div>
+
+            <div class="field">
+                <label for="description">Açıklama</label>
+                <textarea id="description" th:field="*{description}"
+                          th:classappend="${#fields.hasErrors('description')} ? 'invalid'"></textarea>
+                <div class="field-error" th:if="${#fields.hasErrors('description')}" th:errors="*{description}"></div>
+            </div>
+
+            <div class="row">
+                <div class="field">
+                    <label for="dueDate">Son tarih</label>
+                    <input type="date" id="dueDate" th:field="*{dueDate}"
+                           th:classappend="${#fields.hasErrors('dueDate')} ? 'invalid'">
+                    <div class="field-error" th:if="${#fields.hasErrors('dueDate')}" th:errors="*{dueDate}"></div>
+                </div>
+                <div class="field">
+                    <label for="priority">Öncelik</label>
+                    <select id="priority" th:field="*{priority}">
+                        <option th:each="p : ${priorities}" th:value="${p}" th:text="${p.label}"></option>
+                    </select>
+                </div>
+                <div class="field">
+                    <label for="category">Kategori / Etiket</label>
+                    <input type="text" id="category" th:field="*{category}">
+                    <div class="field-error" th:if="${#fields.hasErrors('category')}" th:errors="*{category}"></div>
+                </div>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Kaydet</button>
+            <a th:href="@{/}" class="btn btn-light">Vazgeç</a>
+        </form>
+    </div>
+</div>
+</body>
+</html>
