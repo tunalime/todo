@@ -1,6 +1,6 @@
-package com.gsd.todo.service;
+package com.tunalime.todo.service;
 
-import com.gsd.todo.entity.Task;
+import com.tunalime.todo.entity.Task;
 
 /**
  * Yeni görev açıldığında haberdar edilen bileşen.

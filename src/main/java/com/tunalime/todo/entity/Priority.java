@@ -1,4 +1,4 @@
-package com.gsd.todo.entity;
+package com.tunalime.todo.entity;
 
 /**
  * Görev önceliği. Sıralamada kullanılabilmesi için önem derecesi de tutulur.

@@ -1,9 +1,9 @@
-package com.gsd.todo.controller;
+package com.tunalime.todo.controller;
 
-import com.gsd.todo.entity.Task;
-import com.gsd.todo.service.TaskFilter;
-import com.gsd.todo.service.TaskService;
-import com.gsd.todo.service.TaskSort;
+import com.tunalime.todo.entity.Task;
+import com.tunalime.todo.service.TaskFilter;
+import com.tunalime.todo.service.TaskService;
+import com.tunalime.todo.service.TaskSort;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.autoconfigure.web.servlet.WebMvcTest;

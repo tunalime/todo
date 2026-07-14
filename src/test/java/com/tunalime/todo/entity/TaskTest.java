@@ -1,4 +1,4 @@
-package com.gsd.todo.entity;
+package com.tunalime.todo.entity;
 
 import org.junit.jupiter.api.Test;
 

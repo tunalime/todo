@@ -1,6 +1,6 @@
-package com.gsd.todo.controller;
+package com.tunalime.todo.controller;
 
-import com.gsd.todo.service.TaskNotFoundException;
+import com.tunalime.todo.service.TaskNotFoundException;
 import org.springframework.web.bind.annotation.ControllerAdvice;
 import org.springframework.web.bind.annotation.ExceptionHandler;
 import org.springframework.web.servlet.mvc.support.RedirectAttributes;

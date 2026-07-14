@@ -1,6 +1,6 @@
-package com.gsd.todo.service;
+package com.tunalime.todo.service;
 
-import com.gsd.todo.entity.Task;
+import com.tunalime.todo.entity.Task;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.stereotype.Component;

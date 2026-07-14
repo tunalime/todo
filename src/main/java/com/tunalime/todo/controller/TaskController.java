@@ -1,11 +1,11 @@
-package com.gsd.todo.controller;
+package com.tunalime.todo.controller;
 
-import com.gsd.todo.dto.TaskForm;
-import com.gsd.todo.entity.Priority;
-import com.gsd.todo.entity.Task;
-import com.gsd.todo.service.TaskFilter;
-import com.gsd.todo.service.TaskService;
-import com.gsd.todo.service.TaskSort;
+import com.tunalime.todo.dto.TaskForm;
+import com.tunalime.todo.entity.Priority;
+import com.tunalime.todo.entity.Task;
+import com.tunalime.todo.service.TaskFilter;
+import com.tunalime.todo.service.TaskService;
+import com.tunalime.todo.service.TaskSort;
 import jakarta.validation.Valid;
 import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;

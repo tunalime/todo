@@ -1,6 +1,6 @@
-package com.gsd.todo.repository;
+package com.tunalime.todo.repository;
 
-import com.gsd.todo.entity.Task;
+import com.tunalime.todo.entity.Task;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.data.jpa.repository.Query;
 import org.springframework.data.repository.query.Param;

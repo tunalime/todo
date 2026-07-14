@@ -1,9 +1,9 @@
-package com.gsd.todo.service;
+package com.tunalime.todo.service;
 
-import com.gsd.todo.dto.TaskForm;
-import com.gsd.todo.entity.Priority;
-import com.gsd.todo.entity.Task;
-import com.gsd.todo.repository.TaskRepository;
+import com.tunalime.todo.dto.TaskForm;
+import com.tunalime.todo.entity.Priority;
+import com.tunalime.todo.entity.Task;
+import com.tunalime.todo.repository.TaskRepository;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 import org.springframework.util.StringUtils;

@@ -1,6 +1,6 @@
-package com.gsd.todo.dto;
+package com.tunalime.todo.dto;
 
-import com.gsd.todo.entity.Priority;
+import com.tunalime.todo.entity.Priority;
 import jakarta.validation.constraints.FutureOrPresent;
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.Size;

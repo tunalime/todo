@@ -11,7 +11,7 @@
         <relativePath/>
     </parent>
 
-    <groupId>com.gsd</groupId>
+    <groupId>com.tunalime</groupId>
     <artifactId>todo</artifactId>
     <version>0.0.1-SNAPSHOT</version>
     <name>gsd-todo</name>

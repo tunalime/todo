@@ -1,4 +1,4 @@
-package com.gsd.todo.entity;
+package com.tunalime.todo.entity;
 
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;

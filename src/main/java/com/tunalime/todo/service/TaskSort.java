@@ -1,4 +1,4 @@
-package com.gsd.todo.service;
+package com.tunalime.todo.service;
 
 /**
  * Liste sıralama seçenekleri.
